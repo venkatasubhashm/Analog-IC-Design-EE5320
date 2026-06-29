@@ -1,0 +1,15 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Wed Apr 15 19:31:29 2026 
+Best design point: 1
+Design specs: 
+	MOSCHAR_AIC_7.1_test1_1	corner	Nominal - 
+	Loop Gain Phase		Error	No
+	Loop Gain dB20		Error	No
+Design parameters: 
+
+ExplorerRun.6
+Number of points completed: 1
+Number of simulation errors: 0
+ExplorerRun.6 completed. 
+Current time: Wed Apr 15 19:31:39 2026 

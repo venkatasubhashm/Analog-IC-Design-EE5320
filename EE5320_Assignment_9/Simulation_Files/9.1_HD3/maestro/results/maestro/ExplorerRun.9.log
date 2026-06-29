@@ -1,0 +1,14 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Mon May  4 22:14:10 2026 
+Best design point: 1
+Design specs: 
+	MOSCHAR_AIC_9.1_HD3_1	corner	Nominal - 
+	freq(Vdiff "rising" ?xName "time" ?mode "auto" ?threshold 0.0)		Error	No
+Design parameters: 
+
+ExplorerRun.9
+Number of points completed: 1
+Number of simulation errors: 0
+ExplorerRun.9 completed. 
+Current time: Mon May  4 22:14:20 2026 

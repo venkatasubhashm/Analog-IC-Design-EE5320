@@ -1,0 +1,16 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Mon May  4 22:21:14 2026 
+Best design point: 1
+Design specs: 
+	MOSCHAR_AIC_9.1_HD3_1	corner	Nominal - 
+	v (/Vinp /Vinn); tran (V)		Error	No
+	v (/net7 /net8); tran (V)		Error	No
+	(Vdiff = (VT("/net7") - VT("/net8")))		Error	No
+Design parameters: 
+
+ExplorerRun.10
+Number of points completed: 1
+Number of simulation errors: 0
+ExplorerRun.10 completed. 
+Current time: Mon May  4 22:21:25 2026 

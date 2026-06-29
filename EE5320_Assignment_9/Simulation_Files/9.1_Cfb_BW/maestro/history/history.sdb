@@ -1,0 +1,402 @@
+<?xml version="1.0"?>
+<setupdb version="7">history
+	<active>Active Setup</active>
+	<history>History
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.0
+			<timestamp>May 2 20:55:59 2026</timestamp>
+			<uuid>{8bc24828-24da-48e1-b77d-46ff503b85d1}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.1
+			<timestamp>May 2 22:34:58 2026</timestamp>
+			<uuid>{d9232a1c-c00e-4caa-ab97-2ba7f7cc203e}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.2
+			<timestamp>May 2 22:36:13 2026</timestamp>
+			<uuid>{7d73e69a-dc1a-44a6-93e0-d867a22d5d60}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.3
+			<timestamp>May 2 22:43:46 2026</timestamp>
+			<uuid>{24603a8c-a9b2-4058-bbf6-6205d42b327d}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.4
+			<timestamp>May 2 23:19:21 2026</timestamp>
+			<uuid>{265f484b-328f-4263-99c8-ce19e5245c92}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.5
+			<timestamp>May 2 23:20:16 2026</timestamp>
+			<uuid>{2d92ffe3-3643-4c33-940c-8384632558d8}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.6
+			<timestamp>May 2 23:22:22 2026</timestamp>
+			<uuid>{06e229d4-5aff-4702-9a1c-6585e9c21153}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.7
+			<timestamp>May 2 23:23:01 2026</timestamp>
+			<uuid>{562e5a47-61f0-44df-a286-7bb1b1d5eaa2}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.8
+			<timestamp>May 2 23:26:38 2026</timestamp>
+			<uuid>{4990d928-b716-4998-92e0-d3b59b1f878a}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.9
+			<timestamp>May 2 23:27:24 2026</timestamp>
+			<uuid>{3d3b6d79-9772-4637-b904-c39f34d09fef}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.10
+			<timestamp>May 4 15:43:37 2026</timestamp>
+			<uuid>{5bb4b7fd-07c2-45d6-bee1-9b5009314f61}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.11
+			<timestamp>May 4 16:33:17 2026</timestamp>
+			<uuid>{25b66c8a-2b9c-4a1f-b338-408d6a7fa24d}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.12
+			<timestamp>May 4 16:35:04 2026</timestamp>
+			<uuid>{909d976b-b4ed-405d-8173-9011806a4fb5}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.13
+			<timestamp>May 4 16:35:37 2026</timestamp>
+			<uuid>{ba47bd27-04a5-4711-b5d7-3e260042e774}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.14
+			<timestamp>May 4 18:55:54 2026</timestamp>
+			<uuid>{942df8dc-9d48-48bb-b499-43255ee5c89d}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.15
+			<timestamp>May 4 19:11:11 2026</timestamp>
+			<uuid>{3782e771-b14a-47af-a5fb-0b262c560645}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.16
+			<timestamp>May 4 19:14:30 2026</timestamp>
+			<uuid>{396b9377-fcd9-4399-ad60-e79548708bca}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.17
+			<timestamp>May 4 19:18:04 2026</timestamp>
+			<uuid>{c09a25ac-791d-44cb-803e-df597da383a0}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.18
+			<timestamp>May 4 19:23:57 2026</timestamp>
+			<uuid>{908662fe-cef7-4351-b176-6ddf8b087613}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.19
+			<timestamp>May 4 19:24:24 2026</timestamp>
+			<uuid>{cd6309e8-a29a-4fb8-8389-9405f614badf}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.20
+			<timestamp>May 4 19:24:53 2026</timestamp>
+			<uuid>{09960bf1-cbdc-47a8-814a-5ae6b255eff0}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.21
+			<timestamp>May 4 19:25:58 2026</timestamp>
+			<uuid>{8c3625fe-cc11-4d0b-8c74-25994315c35f}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.22
+			<timestamp>May 4 19:26:23 2026</timestamp>
+			<uuid>{a27d147b-69b0-418d-8104-ac97c1d8d986}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.23
+			<timestamp>May 4 19:42:34 2026</timestamp>
+			<uuid>{f72a3198-ad71-4e3c-8d1d-55b4c062de1e}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.24
+			<timestamp>May 4 19:48:36 2026</timestamp>
+			<uuid>{c066d4df-b97c-4d4e-9cee-6d67d704ea74}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.25
+			<timestamp>May 4 19:51:12 2026</timestamp>
+			<uuid>{3797d5b5-d41f-4aea-9d51-952d05d6f998}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.26
+			<timestamp>May 4 19:52:42 2026</timestamp>
+			<uuid>{7484ad85-0221-4315-a8a2-f7df022eea19}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.27
+			<timestamp>May 4 23:09:09 2026</timestamp>
+			<uuid>{e719b122-9d6e-42e0-b2b7-d2b0db0081a9}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.28
+			<timestamp>May 4 23:12:20 2026</timestamp>
+			<uuid>{94e62062-baef-4595-bbad-3740d7270fc5}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.29
+			<timestamp>May 4 23:12:43 2026</timestamp>
+			<uuid>{f8a0a8d9-f779-4c41-8123-b32528c6fb92}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.30
+			<timestamp>May 4 23:13:08 2026</timestamp>
+			<uuid>{06555b9a-79ff-489c-ad1f-bc97ac649708}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.31
+			<timestamp>May 4 23:14:13 2026</timestamp>
+			<uuid>{714f86eb-090d-4e1d-8d72-fd5b2b6c81db}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.32
+			<timestamp>May 4 23:15:12 2026</timestamp>
+			<uuid>{97adf701-3f38-4970-8c06-bca6660d20e9}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/home/ns25z205/cadence/EE6320_2026/MOSCHAR_AIC/9#2e1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/data/ns25z205/simulation/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/MOSCHAR_AIC/9.1_Cfb_BW/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+	</history>
+</setupdb>

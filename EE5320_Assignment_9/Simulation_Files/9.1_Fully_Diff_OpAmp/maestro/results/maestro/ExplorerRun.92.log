@@ -1,0 +1,15 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Sat May  2 00:49:51 2026 
+Best design point: 1
+Design specs: 
+	MOSCHAR_AIC_9.1.1_diff_pair_1	corner	Nominal - 
+	OS("/M10" "vdsat")		149.5m
+	OS("/M0" "region")		2
+Design parameters: 
+
+ExplorerRun.92
+Number of points completed: 1
+Number of simulation errors: 0
+ExplorerRun.92 completed. 
+Current time: Sat May  2 00:49:58 2026 

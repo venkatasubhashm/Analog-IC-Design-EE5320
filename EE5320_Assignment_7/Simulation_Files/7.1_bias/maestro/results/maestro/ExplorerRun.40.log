@@ -1,0 +1,20 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Wed Apr 15 23:18:19 2026 
+Best design point: 1
+Design specs: 
+	MOSCHAR_AIC_7.1_bias_1	corner	Nominal - 
+	OP("/I0/M1" "gm")		Error	No
+	OP("/I0/M1" "vdsat")		Error	No
+	OP("/I0/M9" "vdsat")		Error	No
+	OP("/I0/M9" "region")		Error	No
+	OP("/I0/M10" "gm")		Error	No
+	OP("/I0/M10" "vdsat")		Error	No
+	OP("/I0/M10" "region")		Error	No
+Design parameters: 
+
+ExplorerRun.40
+Number of points completed: 1
+Number of simulation errors: 0
+ExplorerRun.40 completed. 
+Current time: Wed Apr 15 23:18:33 2026 

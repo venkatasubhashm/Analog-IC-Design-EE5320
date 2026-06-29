@@ -1,0 +1,16 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Mon May  4 17:51:53 2026 
+Best design point: 1
+Design specs: 
+	MOSCHAR_AIC_7.1_ClosedLoop_1	corner	Nominal - 
+	v /Vout; ac dB20(V)		Error	No
+	ymax(clip(deriv(VT("/Vout")) 2e-07 4e-07))		Error	No
+	ymin(clip(deriv(VT("/Vout")) 2e-07 4e-07))		Error	No
+Design parameters: 
+
+ExplorerRun.21
+Number of points completed: 1
+Number of simulation errors: 0
+ExplorerRun.21 completed. 
+Current time: Mon May  4 17:52:05 2026 

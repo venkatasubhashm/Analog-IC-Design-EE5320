@@ -1,0 +1,14 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Sat May  2 14:27:03 2026 
+Best design point: 1
+Design specs: 
+	MOSCHAR_AIC_9.1.1_diff_pair_1	corner	Nominal - 
+	OS("/M11" "gm")		2.687m
+Design parameters: 
+
+ExplorerRun.127
+Number of points completed: 1
+Number of simulation errors: 0
+ExplorerRun.127 completed. 
+Current time: Sat May  2 14:27:13 2026 

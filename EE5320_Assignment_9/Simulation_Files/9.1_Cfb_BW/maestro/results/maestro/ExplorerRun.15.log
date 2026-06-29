@@ -1,0 +1,14 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Mon May  4 19:11:11 2026 
+Best design point: 1
+Design specs: 
+	MOSCHAR_AIC_9.1_Cfb_BW_1	corner	Nominal - 
+	v /net13; dc (V)		Error	No
+Design parameters: 
+
+ExplorerRun.15
+Number of points completed: 1
+Number of simulation errors: 0
+ExplorerRun.15 completed. 
+Current time: Mon May  4 19:11:21 2026 

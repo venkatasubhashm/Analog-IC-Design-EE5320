@@ -1,0 +1,21 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Wed Apr 15 21:30:39 2026 
+Best design point: 1
+Design specs: 
+	MOSCHAR_AIC_7.1_bias_1	corner	Nominal - 
+	OP("/I0/M1" "gm")		1.599m
+	OP("/I0/M1" "vdsat")		-127.9m
+	OP("/I0/M9" "gm")		2.614m
+	OP("/I0/M9" "vdsat")		-195.8m
+	OP("/I0/M9" "region")		2
+	OP("/I0/M10" "gm")		4.351m
+	OP("/I0/M10" "vdsat")		113.5m
+	OP("/I0/M10" "region")		2
+Design parameters: 
+
+ExplorerRun.4
+Number of points completed: 1
+Number of simulation errors: 0
+ExplorerRun.4 completed. 
+Current time: Wed Apr 15 21:30:49 2026 
